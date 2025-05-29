@@ -1,0 +1,16 @@
+# Description
+Instructions on how to compile MiRS on Discover
+# Dependencies
+First, unload all prior modules:
+`module purge`
+Then load the following modules from the spack-stack in the given order:
+```
+module use /gpfsm/dswdev/jcsda/spack-stack/scu17/spack-stack-1.9.0/envs/ue-intel-2021.10.0/install/modulefiles/Core
+module load stack-intel/2021.10.0
+module load stack-intel-oneapi-mpi/2021.10.0
+module load hdf5/1.14.3
+module load hdf-eos2/2.20v1.00
+module load cmake/3.30.3
+module load git
+```
+# Configuration
