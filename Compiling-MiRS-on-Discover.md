@@ -13,4 +13,21 @@ module load hdf-eos2/2.20v1.00
 module load cmake/3.30.3
 module load git
 ```
+Lastly, make sure that the files `./configure-with-cmake.bash` contains the right paths for the necessary dependencies.
+
 # Configuration
+Create a build directory:
+```
+mkdir build
+cd build/
+```
+Run `cmake` to configure the build:
+```
+cmake ..
+```
+
+# Compilation 
+To compile the source code, type make:
+```
+make -j4
+```
