@@ -31,3 +31,8 @@ To compile the source code, type make:
 ```
 make -j4
 ```
+# Caveats
+The following mirs elements do *not* compile successfully right now:
+* `src/testbed/rdr2tdr/`
+* `src/testbed/sfr/`
+* `src/testbed/mirs2nc`
