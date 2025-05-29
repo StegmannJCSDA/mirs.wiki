@@ -18,7 +18,7 @@ This module has the following description:
 Module that contains all subroutines needed for the interface with the forward operator.
 ```
 In `./lib/FwdOperProcess/FwdOperator.f90`, the procedure `CRTM_Init` is called in `SUBROUTINE Init_CRTM`.
-The remaining functions are called in `SUBROUTINE FwdOper`. This MiRS procedure is then called in `./1dvar/1dvar.f90`.
+The remaining functions are called in `SUBROUTINE FwdOper`. This MiRS procedure is then called in the 1DVAR retrieval `PROGRAM retr1dvar` inside the source file `./1dvar/1dvar.f90`.
 
 
 
