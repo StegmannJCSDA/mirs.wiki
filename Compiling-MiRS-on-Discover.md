@@ -14,6 +14,10 @@ module load cmake/3.30.3
 module load git
 module load netcdf-c/4.9.2 netcdf-cxx4/4.3.1 netcdf-fortran/4.6.1
 ```
+To compile CRTMv3, the following netCDF modules also need to be loaded:
+```
+module load netcdf-c/4.9.2 netcdf-cxx4/4.3.1 netcdf-fortran/4.6.1
+```
 Lastly, make sure that the files `./configure-with-cmake.bash` contains the right paths for the necessary dependencies.
 
 # Configuration
