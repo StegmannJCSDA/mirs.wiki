@@ -12,7 +12,6 @@ module load hdf5/1.14.3
 module load hdf-eos2/2.20v1.00
 module load cmake/3.30.3
 module load git
-module load netcdf-c/4.9.2 netcdf-cxx4/4.3.1 netcdf-fortran/4.6.1
 ```
 To compile CRTMv3, the following netCDF modules also need to be loaded:
 ```
