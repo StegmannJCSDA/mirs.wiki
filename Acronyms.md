@@ -1,3 +1,3 @@
 List of acronyms:
 * **CRTM**: Community Radiative Transfer Model
-* **MiRS**: Microwave Integrated Retrieval System
+* **MiRS**: Microwave integrated Retrieval System
