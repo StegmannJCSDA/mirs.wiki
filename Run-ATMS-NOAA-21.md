@@ -19,7 +19,21 @@ from `mirs/scripts` folder run `./n21_scs_daily_product.bash 2024-10-30`.
 
 
 # NWP Step
+Modify `mirs/scripts/run_AWS_download.sh` : 
+```
+  --local_data_dir="/discover/nobackup/projects/hympi/nshahrou/data/" \.      change to data/ExternalData/rdr/n21_atms/2024-10-30/. (CDATE)
+  --sdate="2024-10-30-00" \          CDATE
+  --edate="2024-10-31-18" \          CDATE
+  --cdata_name="ATMS-NOAA21"         you need to run for  "GFS"
+```
 
+Modify `scripts/extract_gfs.sh`
+```
+dir_in="/discover/nobackup/projects/hympi/nshahrou/data/GFS/"
+dir_out="/discover/nobackup/projects/hympi/nshahrou/mirs/data/ExternalData/gridNWP_analys/". this needs to be output file in your mirs/data
+```
+Run it `sh extract_gfs.sh 20241030`
+in Progress....
 # 1DVAR Step
 
 # Figs generation 
