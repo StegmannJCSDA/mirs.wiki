@@ -19,3 +19,7 @@ from `mirs/scripts` folder run `./n21_scs_daily_product.bash 2024-10-30`.
 
 
 # NWP Step
+
+# 1DVAR Step
+
+# Figs generation 
